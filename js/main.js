@@ -276,8 +276,8 @@
       return;
     }
     const ok = C.filter((c) => c.statut === "Obtenue").length;
-    set("#certs-count", `${ok} obtenue${ok > 1 ? "s" : ""} · ${C.length - ok} en cours`);
-    const statuts = [...new Set(C.map((c) => c.statut))];
+    set("#certs-count", `${ok} obtenue${ok > 1 ? "s" : ""}` + (C.length - ok ? ` · ${C.length - ok} en cours` : ""));
+    const statuts = [...new Set(C.map((c) => c.statut))]; $("#cert-filters").hidden = statuts.length < 2; $("#cert-shown").hidden = statuts.length < 2;
     html("#cert-filters", `<button class="filter active" data-filter="all">Toutes (${C.length})</button>` +
       statuts.map((s) => `<button class="filter" data-filter="${esc(s)}">${esc(s)} (${C.filter((c) => c.statut === s).length})</button>`).join(""));
     html("#certs", C.map((c) => `
@@ -285,7 +285,7 @@
         <div class="cert__top"><span class="cert__org mono">${esc(c.organisme)}</span>${statutBadge(c.statut)}</div>
         <h3>${esc(c.nom)}</h3>
         <p>${esc(c.description)}</p>
-        <span class="cert__date mono">${esc(c.date)}</span>
+        <span class="cert__date mono">${esc(c.date)}</span>${c.fichier ? `<a class="cert__img" href="${esc(c.fichier)}" target="_blank" rel="noopener" title="Voir le certificat en grand"><img src="${esc(c.fichier)}" alt="Certificat ${esc(c.nom)}" loading="lazy"></a>` : ""}
       </article>`).join(""));
     filtres("#cert-filters", ".cert", "statut", "#cert-shown");
   }
