@@ -33,16 +33,6 @@ Object.assign(PORTFOLIO, {
           "Si un utilisateur m'appelle parce qu'il ne reçoit plus son code SMS, il faut penser au CAPTCHA bloqué par le filtrage. Et ça confirme que le SMS est en fin de vie : mieux vaut passer les utilisateurs sur l'application ou une passkey."
       },
       {
-        date: "24/11/2026", source: "IT-Connect",
-        titre: "privacyIDEA : un serveur MFA open source pour sécuriser Windows et l'Active Directory",
-        url: "https://www.it-connect.fr/tuto-privacyidea-serveur-mfa-open-source/",
-        resume:
-          "Tutoriel qui installe privacyIDEA, un serveur MFA gratuit et open source, sur une VM Linux reliée à un contrôleur de domaine Active Directory. " +
-          "Grâce à un plugin installé sur le poste, l'ouverture de session Windows demande le mot de passe AD puis un second facteur (code TOTP, push, clé FIDO2…).",
-        retenu:
-          "La MFA ne sert pas qu'à Microsoft 365 : on peut aussi la mettre à l'ouverture de session Windows d'un domaine AD, avec un outil gratuit. C'est un bon projet à refaire sur mes VM."
-      },
-      {
         date: "16/11/2026", source: "Université de Pau (UPPA)",
         titre: "Activez l'authentification à double facteur sur votre compte UPPA",
         url: "https://organisation.univ-pau.fr/fr/securite/evenements/secnum-2026-12-activez-l-authentification-a-double-facteur-sur-votre-compte-uppa.html",
@@ -51,16 +41,6 @@ Object.assign(PORTFOLIO, {
           "accompagnement en janvier, puis MFA obligatoire pour tous les comptes le 1ᵉʳ février 2027 (code d'une application ou notification push).",
         retenu:
           "Un vrai exemple de déploiement : on ne force pas la MFA du jour au lendemain. On laisse du temps, on documente et on accompagne les utilisateurs, sinon le support est débordé."
-      },
-      {
-        date: "09/11/2026", source: "IT-Connect",
-        titre: "SonicWall : une faille dans le VPN SSL permet de contourner le MFA et elle est exploitée",
-        url: "https://www.it-connect.fr/sonicwall-vpn-ssl-faille-saml-mfa-cve-2026-19868/",
-        resume:
-          "La faille CVE-2026-19868 touche le VPN SSL des pare-feux SonicWall configurés avec SAML : un attaquant peut se connecter sans passer par le MFA. " +
-          "Elle est déjà exploitée et il n'existe pas de solution de contournement : il faut mettre à jour le pare-feu.",
-        retenu:
-          "Activer la MFA ne suffit pas si l'équipement qui l'applique a une faille. Il faut aussi tenir à jour les pare-feux et VPN et suivre les alertes de sécurité."
       },
       {
         date: "19/10/2026", source: "IT-Connect",
