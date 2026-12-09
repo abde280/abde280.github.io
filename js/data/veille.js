@@ -9,7 +9,7 @@ window.PORTFOLIO = window.PORTFOLIO || {};
 Object.assign(PORTFOLIO, {
   /* ===================== VEILLE TECHNOLOGIQUE ===================== */
   veille: {
-    miseAJour: "17 novembre 2026",
+    miseAJour: "9 décembre 2026",
     sujet: "La double authentification (MFA) : protéger les comptes des utilisateurs",
     problematique: "La double authentification suffit-elle à protéger les comptes des utilisateurs ?",
     pourquoi:
@@ -23,54 +23,54 @@ Object.assign(PORTFOLIO, {
     ],
     articles: [
       {
-        date: "24/09/2026", source: "IT-Connect",
-        titre: "97 % des victimes de ransomware avaient la MFA : où sont les angles morts ?",
-        url: "https://www.it-connect.fr/97-des-victimes-de-ransomware-avaient-le-mfa-ou-sont-les-angles-morts/",
+        date: "02/12/2026", source: "eSecurity Planet",
+        titre: "Microsoft ajoute un CAPTCHA à l'authentification MFA par téléphone d'Entra ID",
+        url: "https://www.esecurityplanet.com/fr/cybersecurity/microsoft-ajoute-un-captcha-a-lauthentification-mfa-par-telephone-dentra-id-ce-que-les-equipes-it-doivent-verifier/",
         resume:
-          "D'après le rapport State of Ransomware 2026 de Sophos, presque toutes les victimes attaquées via un identifiant volé avaient la MFA. " +
-          "Mais elle était souvent activée sur Microsoft 365 et absente du VPN, du bureau à distance ou des consoles d'administration.",
+          "Depuis mi-novembre 2026, quand Entra ID détecte une tentative suspecte, l'utilisateur doit résoudre un CAPTCHA avant de recevoir son code par SMS ou son appel. " +
+          "Le but est de bloquer la fraude automatisée, où des robots déclenchent des milliers de SMS et d'appels. Si un pare-feu ou un proxy bloque le CAPTCHA, le code n'arrive jamais.",
         retenu:
-          "La MFA n'est pas inutile, elle est souvent incomplète. Il faut la mettre sur tous les accès, pas seulement sur la messagerie."
+          "Si un utilisateur m'appelle parce qu'il ne reçoit plus son code SMS, il faut penser au CAPTCHA bloqué par le filtrage. Et ça confirme que le SMS est en fin de vie : mieux vaut passer les utilisateurs sur l'application ou une passkey."
       },
       {
-        date: "09/09/2026", source: "IT-Connect",
-        titre: "Phishing Microsoft 365 : BigBear 2.0 a contourné la MFA de 258 entreprises",
-        url: "https://www.it-connect.fr/bigbear-2-0-phishing-microsoft-365-mfa/",
+        date: "24/11/2026", source: "IT-Connect",
+        titre: "privacyIDEA : un serveur MFA open source pour sécuriser Windows et l'Active Directory",
+        url: "https://www.it-connect.fr/tuto-privacyidea-serveur-mfa-open-source/",
         resume:
-          "Un kit de phishing place une fausse page entre la victime et le vrai portail Microsoft (attaque « AiTM »). " +
-          "Il récupère le cookie de session une fois la MFA validée. La France est le 2ᵉ pays le plus touché.",
+          "Tutoriel qui installe privacyIDEA, un serveur MFA gratuit et open source, sur une VM Linux reliée à un contrôleur de domaine Active Directory. " +
+          "Grâce à un plugin installé sur le poste, l'ouverture de session Windows demande le mot de passe AD puis un second facteur (code TOTP, push, clé FIDO2…).",
         retenu:
-          "Si un compte est compromis, changer le mot de passe ne suffit pas : il faut aussi révoquer les sessions actives."
+          "La MFA ne sert pas qu'à Microsoft 365 : on peut aussi la mettre à l'ouverture de session Windows d'un domaine AD, avec un outil gratuit. C'est un bon projet à refaire sur mes VM."
       },
       {
-        date: "23/07/2026", source: "IT-Connect",
-        titre: "Microsoft 365 : la fin de la MFA par SMS et appel au profit des passkeys",
-        url: "https://www.it-connect.fr/entra-id-fin-authentification-sms-appel-passkeys/",
+        date: "16/11/2026", source: "Université de Pau (UPPA)",
+        titre: "Activez l'authentification à double facteur sur votre compte UPPA",
+        url: "https://organisation.univ-pau.fr/fr/securite/evenements/secnum-2026-12-activez-l-authentification-a-double-facteur-sur-votre-compte-uppa.html",
         resume:
-          "Microsoft arrête la MFA par SMS et appel dans Entra ID. À partir de septembre 2026, les utilisateurs sont invités à créer une passkey, " +
-          "qui deviendra obligatoire après le 1ᵉʳ février 2027. Raison : le SMS est trop facile à intercepter.",
+          "Après de nombreux comptes piratés par hameçonnage depuis début 2026, l'université déploie la MFA par étapes : activation libre dès le 1ᵉʳ décembre 2026, " +
+          "accompagnement en janvier, puis MFA obligatoire pour tous les comptes le 1ᵉʳ février 2027 (code d'une application ou notification push).",
         retenu:
-          "Ça touche directement les comptes que je gère : il faudra accompagner les utilisateurs pour qu'ils enregistrent leur passkey à temps."
+          "Un vrai exemple de déploiement : on ne force pas la MFA du jour au lendemain. On laisse du temps, on documente et on accompagne les utilisateurs, sinon le support est débordé."
       },
       {
-        date: "12/05/2026", source: "Journal du Geek",
-        titre: "L'IA peut contourner la protection la plus sécurisée du web en quelques minutes",
-        url: "https://www.journaldugeek.com/2026/05/12/lia-peut-contourner-la-protection-la-plus-securisee-du-web-en-quelques-minutes/",
+        date: "09/11/2026", source: "IT-Connect",
+        titre: "SonicWall : une faille dans le VPN SSL permet de contourner le MFA et elle est exploitée",
+        url: "https://www.it-connect.fr/sonicwall-vpn-ssl-faille-saml-mfa-cve-2026-19868/",
         resume:
-          "Des kits prêts à l'emploi permettent de contourner la MFA en temps réel pour quelques centaines de dollars. " +
-          "L'IA rend les e-mails de phishing plus crédibles et plus nombreux.",
+          "La faille CVE-2026-19868 touche le VPN SSL des pare-feux SonicWall configurés avec SAML : un attaquant peut se connecter sans passer par le MFA. " +
+          "Elle est déjà exploitée et il n'existe pas de solution de contournement : il faut mettre à jour le pare-feu.",
         retenu:
-          "L'utilisateur reste le maillon clé : il faut le sensibiliser à vérifier l'adresse du site avant de se connecter."
+          "Activer la MFA ne suffit pas si l'équipement qui l'applique a une faille. Il faut aussi tenir à jour les pare-feux et VPN et suivre les alertes de sécurité."
       },
       {
-        date: "14/01/2026", source: "Okta",
-        titre: "Pourquoi l'authentification multifacteur de base ne suffit pas à contrer le phishing moderne",
-        url: "https://www.okta.com/fr-fr/newsroom/articles/why-basic-mfa-isnt-enough/",
+        date: "19/10/2026", source: "IT-Connect",
+        titre: "SSPR et Entra Connect Sync : Microsoft modifie le calendrier, les nouvelles dates à retenir",
+        url: "https://www.it-connect.fr/sspr-et-entra-connect-sync-microsoft-modifie-le-calendrier-les-nouvelles-dates-a-retenir/",
         resume:
-          "Les codes à usage unique et les notifications push peuvent être interceptés ou validés par erreur. " +
-          "L'article recommande des méthodes résistantes au phishing, comme FIDO2 et les passkeys.",
+          "Depuis novembre 2026, la réinitialisation de mot de passe en libre-service (SSPR) d'Entra ID n'accepte plus le téléphone ou l'e-mail de l'annuaire : " +
+          "l'utilisateur doit avoir enregistré ses méthodes d'authentification, sinon il ne peut plus réinitialiser son mot de passe seul.",
         retenu:
-          "Toutes les MFA ne se valent pas : une clé de sécurité ou une passkey protège mieux qu'un code reçu par SMS."
+          "Ça touche directement les comptes que je gère dans Entra ID : il faut vérifier que chaque utilisateur a bien enregistré ses méthodes, sinon ce sont des tickets « mot de passe oublié » en plus."
       }
     ],
     synthese: {
@@ -97,7 +97,7 @@ Object.assign(PORTFOLIO, {
         "Google Alerts — alertes sur « MFA », « double authentification », « passkey », « Entra ID »",
         "LinkedIn — publications de professionnels de la cybersécurité"
       ],
-      sources: ["IT-Connect", "Journal du Geek", "Blog Okta (éditeur de solutions d'identité)", "CERT-FR et ANSSI", "Documentation Microsoft Learn"],
+      sources: ["IT-Connect", "eSecurity Planet", "Sites officiels des organisations (ex. Université de Pau)", "CERT-FR et ANSSI", "Documentation Microsoft Learn"],
       regle: "Aucun chiffre sans sa source.",
       rythme: "Un passage rapide chaque semaine, et un nouvel article ajouté au journal dès qu'une actualité est importante."
     }
