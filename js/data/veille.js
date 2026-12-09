@@ -16,10 +16,10 @@ Object.assign(PORTFOLIO, {
       "En alternance, je gère les comptes utilisateurs sur Microsoft Entra ID, là où la MFA se configure. " +
       "C'est un sujet précis, qui touche tout le monde au quotidien, et qui me prépare à l'épreuve E7 de cybersécurité. Pour suivre ce sujet, je m'informe principalement sur le site IT-Connect (it-connect.fr) et grâce à des alertes Google Alerts sur l'actualité de la MFA.",
     axes: [
-      "La MFA devient obligatoire (Microsoft, Google…)",
-      "Comment les pirates la contournent",
-      "Les méthodes : SMS, application, passkeys",
-      "Sur le terrain : la gestion des comptes dans Entra ID"
+      "La MFA devient obligatoire dans les organisations",
+      "La fin du SMS au profit de l'application et des passkeys",
+      "Sur le terrain : la gestion des comptes dans Entra ID",
+      "Accompagner les utilisateurs pendant le déploiement"
     ],
     articles: [
       {
@@ -55,29 +55,30 @@ Object.assign(PORTFOLIO, {
     ],
     synthese: {
       constat:
-        "La MFA devient la règle : Microsoft et Google l'imposent progressivement, et elle bloque la grande majorité des piratages de comptes.",
+        "La MFA devient la règle : des organisations comme l'Université de Pau la rendent obligatoire pour tous les comptes, " +
+        "et Microsoft fait évoluer Entra ID pour pousser les méthodes les plus solides.",
       effets:
-        "Les pirates s'adaptent avec des kits qui volent la session après la MFA. Et dans beaucoup d'entreprises, la MFA protège la messagerie " +
-        "mais pas le VPN, le bureau à distance ou les consoles d'administration. Les méthodes faibles comme le SMS sont abandonnées au profit des passkeys.",
+        "Le SMS et l'appel sont de plus en plus encadrés : Microsoft ajoute un CAPTCHA contre la fraude automatisée et pousse les utilisateurs vers l'application ou les passkeys. " +
+        "Les méthodes d'authentification servent aussi à réinitialiser son mot de passe : un utilisateur qui ne les a pas enregistrées se retrouve bloqué. " +
+        "Et un déploiement trop brutal crée des blocages et des appels au support.",
       pourAdmin: [
-        "Activer la MFA pour tous les comptes, en commençant par les administrateurs",
-        "Préférer l'application ou les passkeys plutôt que le SMS",
-        "Couvrir aussi le VPN, le bureau à distance et les consoles d'administration",
-        "En cas de compte piraté : nouveau mot de passe ET révocation des sessions",
-        "Apprendre aux utilisateurs à ne jamais valider une demande qu'ils n'ont pas faite"
+        "Vérifier dans Entra ID que chaque utilisateur a bien enregistré ses méthodes d'authentification",
+        "Faire passer les utilisateurs du SMS à l'application ou à une passkey",
+        "Vérifier que le pare-feu et le proxy laissent passer les vérifications de Microsoft",
+        "Déployer la MFA par étapes : information, période d'activation libre, puis obligation",
+        "Préparer le support : documentation, aide à l'enregistrement, réponse aux codes non reçus"
       ],
       avis:
-        "Pour moi, la MFA reste la base : un mot de passe seul ne suffit plus. Mais ce n'est pas une protection magique. " +
-        "Il faut l'activer partout, choisir des méthodes solides et former les utilisateurs. Dans mon alternance, je gère des comptes " +
+        "Pour moi, la MFA reste la base : un mot de passe seul ne suffit plus. Mais l'activer ne suffit pas : il faut choisir des méthodes solides " +
+        "et accompagner les utilisateurs, sinon ils se retrouvent bloqués et le support est débordé. Dans mon alternance, je gère des comptes " +
         "sur Entra ID : c'est exactement là que ces réglages se font."
     },
     methode: {
       outils: [
-        "Feedly — flux RSS des sites spécialisés",
-        "Google Alerts — alertes sur « MFA », « double authentification », « passkey », « Entra ID »",
-        "LinkedIn — publications de professionnels de la cybersécurité"
+        "IT-Connect — consultation régulière du site (actualités et tutoriels)",
+        "Google Alerts — alertes sur « MFA », « double authentification », « passkey », « Entra ID »"
       ],
-      sources: ["IT-Connect", "eSecurity Planet", "Sites officiels des organisations (ex. Université de Pau)", "CERT-FR et ANSSI", "Documentation Microsoft Learn"],
+      sources: ["IT-Connect", "eSecurity Planet", "Sites officiels des organisations (ex. Université de Pau)"],
       regle: "Aucun chiffre sans sa source.",
       rythme: "Un passage rapide chaque semaine, et un nouvel article ajouté au journal dès qu'une actualité est importante."
     }
